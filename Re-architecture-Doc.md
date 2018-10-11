@@ -4,6 +4,6 @@ Right now the pieces are a webserver (hosts badge images and html), react/web3 f
 
 Benefits:
 
-Node watches ethereum events so user doesn't have to in browser
-Removes dedicated webserver
-Heroku goes to sleep and causes badge images to be slow to load or timeout. Hosting on s3 will mean they are always available.
+* Node watches ethereum events so user doesn't have to in browser
+* Removes dedicated webserver
+* Heroku goes to sleep and causes badge images to be slow to load or timeout. Hosting on s3 will mean they are always available.
